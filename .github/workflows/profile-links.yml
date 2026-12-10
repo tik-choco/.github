@@ -1,0 +1,33 @@
+# Keeps the organization profile in sync with the repositories it points to:
+# fails when a linked repository, doc page or app URL disappears or moves.
+# Versions in the profile are shields.io badges, so they never go stale.
+name: Profile links
+
+on:
+  push:
+    paths: ["profile/**", ".github/workflows/profile-links.yml"]
+  pull_request:
+    paths: ["profile/**", ".github/workflows/profile-links.yml"]
+  schedule:
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --max-retries 3
+            --exclude 'github\.com/tik-choco/\.github-private'
+            --exclude 'img\.shields\.io'
+            --exclude 'www\.npmjs\.com'
+            --exclude '127\.0\.0\.1'
+            profile/README.md
+          fail: true
