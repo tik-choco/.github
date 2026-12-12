@@ -1,0 +1,136 @@
+{
+  "description": "TikChoco MistLib ecosystem: scoped npm updates, paired PRs, no automatic merges by default.",
+  "enabledManagers": [
+    "npm"
+  ],
+  "dependencyDashboard": true,
+  "ignoreUnstable": true,
+  "automerge": false,
+  "ignoreTests": false,
+  "platformAutomerge": false,
+  "prConcurrentLimit": 3,
+  "rangeStrategy": "replace",
+  "lockFileMaintenance": {
+    "enabled": false
+  },
+  "packageRules": [
+    {
+      "matchManagers": [
+        "npm"
+      ],
+      "matchDatasources": [
+        "npm"
+      ],
+      "enabled": false
+    },
+    {
+      "matchManagers": [
+        "npm"
+      ],
+      "matchDatasources": [
+        "npm"
+      ],
+      "matchPackageNames": [
+        "@tik-choco/mistlib",
+        "@tik-choco/mistlib-web",
+        "@tik-choco/mistlib-mcp",
+        "@tik-choco/mistai",
+        "@tik-choco/mistvault",
+        "@tik-choco/mistseed",
+        "@tik-choco/mistsign"
+      ],
+      "enabled": true
+    },
+    {
+      "matchManagers": [
+        "npm"
+      ],
+      "matchDatasources": [
+        "npm"
+      ],
+      "matchPackageNames": [
+        "@tik-choco/mistlib",
+        "@tik-choco/mistlib-web"
+      ],
+      "groupName": "MistLib engine and Web wrapper",
+      "groupSlug": "mistlib-engine-web"
+    },
+    {
+      "matchManagers": [
+        "npm"
+      ],
+      "matchDatasources": [
+        "npm"
+      ],
+      "matchPackageNames": [
+        "@tik-choco/mistseed",
+        "@tik-choco/mistsign"
+      ],
+      "groupName": "MistSeed and MistSign",
+      "groupSlug": "mistseed-mistsign"
+    },
+    {
+      "matchManagers": [
+        "npm"
+      ],
+      "matchDatasources": [
+        "npm"
+      ],
+      "matchPackageNames": [
+        "@tik-choco/mistlib",
+        "@tik-choco/mistlib-web",
+        "@tik-choco/mistlib-mcp",
+        "@tik-choco/mistai",
+        "@tik-choco/mistvault",
+        "@tik-choco/mistseed",
+        "@tik-choco/mistsign"
+      ],
+      "matchDepTypes": [
+        "peerDependencies"
+      ],
+      "enabled": false
+    },
+    {
+      "matchManagers": [
+        "npm"
+      ],
+      "matchDatasources": [
+        "npm"
+      ],
+      "matchPackageNames": [
+        "@tik-choco/mistlib"
+      ],
+      "matchCurrentVersion": "/^0\\.8\\.0-beta\\.\\d+$/",
+      "ignoreUnstable": false,
+      "allowedVersions": "/^0\\.8\\.0-beta\\.\\d+$/"
+    },
+    {
+      "matchManagers": [
+        "npm"
+      ],
+      "matchDatasources": [
+        "npm"
+      ],
+      "matchPackageNames": [
+        "@tik-choco/mistlib-web"
+      ],
+      "matchCurrentVersion": "/^0\\.3\\.1-beta\\.\\d+$/",
+      "ignoreUnstable": false,
+      "allowedVersions": "/^0\\.3\\.1-beta\\.\\d+$/"
+    },
+    {
+      "matchManagers": [
+        "npm"
+      ],
+      "matchDatasources": [
+        "npm"
+      ],
+      "matchPackageNames": [
+        "@tik-choco/mistai"
+      ],
+      "matchCurrentVersion": "/^0\\.11\\.0-beta\\.\\d+$/",
+      "ignoreUnstable": false,
+      "allowedVersions": "/^0\\.11\\.0-beta\\.\\d+$/"
+    }
+  ]
+}
