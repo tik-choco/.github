@@ -3,7 +3,6 @@
   "enabledManagers": [
     "npm"
   ],
-  "dependencyDashboard": true,
   "ignoreUnstable": true,
   "automerge": false,
   "ignoreTests": false,
