@@ -1,0 +1,31 @@
+{
+  "description": "Verified rollout target for the engine/Web beta tracks. Advance both fields only after exact npm peer metadata and producer CI pass.",
+  "packageRules": [
+    {
+      "matchManagers": [
+        "npm"
+      ],
+      "matchDatasources": [
+        "npm"
+      ],
+      "matchPackageNames": [
+        "@tik-choco/mistlib"
+      ],
+      "matchCurrentVersion": "/^0\\.8\\.0-beta\\.\\d+$/",
+      "allowedVersions": "0.8.0-beta.6"
+    },
+    {
+      "matchManagers": [
+        "npm"
+      ],
+      "matchDatasources": [
+        "npm"
+      ],
+      "matchPackageNames": [
+        "@tik-choco/mistlib-web"
+      ],
+      "matchCurrentVersion": "/^0\\.3\\.1-beta\\.\\d+$/",
+      "allowedVersions": "0.3.1-beta.7"
+    }
+  ]
+}
